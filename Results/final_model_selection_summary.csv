@@ -1,0 +1,2 @@
+Selected_Model,MAE,RMSE,MAPE,Forecast_File
+7-Day Moving Average,3224.72,3894.48,11.33,recursive_baseline_forecast_results.csv

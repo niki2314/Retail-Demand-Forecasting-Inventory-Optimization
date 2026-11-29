@@ -1,0 +1,5 @@
+Model,MAE,RMSE,MAPE (%),Records Evaluated
+7-Day Moving Average,3224.72,3894.48,11.33,365
+Holt-Winters,7740.5,9182.76,24.02,365
+Simple Exponential Smoothing,8487.67,10190.35,26.27,365
+Holt Linear Trend,32771.39,36558.51,109.09,365

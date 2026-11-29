@@ -1,0 +1,13 @@
+KPI,Value
+Total Store-Item Combinations,500.0
+Stores Analyzed,10.0
+Items Analyzed,50.0
+Low Stock Risk Count,0.0
+Low Stock Risk Percentage,0.0
+Healthy Stock Count,500.0
+Healthy Stock Percentage,100.0
+Overstock Risk Count,0.0
+Overstock Risk Percentage,0.0
+Total Recommended Order Units,0.0
+Average Safety Stock,64.66
+Average Reorder Point,430.44

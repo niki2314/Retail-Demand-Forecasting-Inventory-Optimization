@@ -1,0 +1,67 @@
+Retail Demand Forecasting & Inventory Optimization System
+SQL Business Insights
+
+1. Project Overview
+The dataset contains 913,000 daily sales records covering 10 stores and 50 items from January 2013 to December 2017. SQL was used to analyze sales performance, demand patterns, store performance, item contribution, and inventory-related metrics.
+
+2. Overall Sales Performance
+- Total recorded sales quantity: 47,704,512 units.
+- The dataset covers five years of sales history.
+- Sales data was analyzed at store, item, monthly, quarterly, and yearly levels.
+
+3. Yearly Sales Trend
+Yearly sales increased throughout the analyzed period.
+
+| Year | Total Sales |
+|---|---:|
+| 2013 | 7,941,243 |
+| 2014 | 9,135,482 |
+| 2015 | 9,536,887 |
+| 2016 | 10,337,160 |
+| 2017 | 10,753,740 |
+
+The data shows an overall upward trend in yearly sales during the five-year period.
+
+4. Store Performance
+Store-wise analysis showed differences in sales volumes across the 10 stores.
+
+- Store 2 recorded the highest total sales: 6,120,128.
+- Store 8 recorded 5,856,169 sales.
+- Store 3 recorded 5,435,144 sales.
+- Store 10 recorded 5,360,158 sales.
+- Store 7 recorded the lowest total sales: 3,320,009.
+
+This indicates that sales demand is not equally distributed across stores.
+
+5. Item-Level Analysis
+Item-level analysis was performed to identify high-demand and low-demand items, compare sales volumes, and examine the contribution of individual items to overall sales.
+
+This analysis supports prioritizing items with higher demand during forecasting and inventory planning.
+
+6. Time-Based Analysis
+Monthly, quarterly, and yearly sales analysis was performed to understand changes in demand over time. Month-over-month and year-over-year growth calculations were also explored to identify demand trends.
+
+7. ABC Analysis
+ABC classification was performed using cumulative sales-volume contribution.
+
+- A items: Items contributing to the first 80% of cumulative sales volume.
+- B items: Items contributing from 80% to 95%.
+- C items: Remaining items.
+
+Because product prices were not available, the classification was based on sales volume rather than revenue or monetary value.
+
+8. Inventory Analysis
+SQL was used to explore inventory-related calculations, including:
+
+- Average daily demand
+- Demand variability
+- Moving averages
+- Lead-time demand
+- Safety stock
+- Reorder points
+- Inventory prioritization
+
+These calculations provide a foundation for the inventory optimization phase.
+
+9. Conclusion
+SQL analysis helped transform raw daily sales records into useful business information. The findings establish the foundation for Python-based exploratory analysis, demand forecasting, and inventory optimization in the next stages of the project.

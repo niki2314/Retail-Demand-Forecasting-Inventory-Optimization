@@ -1,0 +1,1 @@
+store,item,total_demand,avg_daily_demand,std_daily_demand,min_daily_demand,max_daily_demand,zero_sales_days,demand_cv,safety_stock,lead_time_demand,reorder_point,simulated_current_stock,stock_cover_days,inventory_status,target_stock,recommended_order_quantity,replenishment_action
